@@ -1,0 +1,3809 @@
+{
+    "application_properties": {
+        "i18nAssets": [],
+        "useTouch": true,
+        "layerOrder": [
+            {
+                "layer": 0,
+                "enabled": true,
+                "transparent": false
+            },
+            {
+                "layer": 1,
+                "enabled": true,
+                "transparent": false
+            },
+            {
+                "layer": 2,
+                "enabled": true,
+                "transparent": false
+            },
+            {
+                "layer": 0,
+                "enabled": true,
+                "transparent": true
+            },
+            {
+                "layer": 3,
+                "enabled": true,
+                "transparent": false
+            },
+            {
+                "layer": 3,
+                "enabled": true,
+                "transparent": true
+            },
+            {
+                "layer": 4,
+                "enabled": true,
+                "transparent": true
+            }
+        ],
+        "externalScripts": [],
+        "height": 720,
+        "vr": false,
+        "useModelV2": false,
+        "antiAlias": true,
+        "layers": {
+            "0": {
+                "transparentSortMode": 3,
+                "opaqueSortMode": 2,
+                "name": "World"
+            },
+            "1": {
+                "transparentSortMode": 3,
+                "opaqueSortMode": 2,
+                "name": "Depth"
+            },
+            "2": {
+                "transparentSortMode": 3,
+                "opaqueSortMode": 0,
+                "name": "Skybox"
+            },
+            "3": {
+                "transparentSortMode": 3,
+                "opaqueSortMode": 0,
+                "name": "Immediate"
+            },
+            "4": {
+                "transparentSortMode": 1,
+                "opaqueSortMode": 1,
+                "name": "UI"
+            }
+        },
+        "width": 1280,
+        "useDevicePixelRatio": true,
+        "useKeyboard": true,
+        "maxAssetRetries": 5,
+        "powerPreference": "high-performance",
+        "batchGroups": [],
+        "preserveDrawingBuffer": false,
+        "useLegacyScripts": false,
+        "enableSharedArrayBuffer": true,
+        "fillMode": "FILL_WINDOW",
+        "scripts": [
+            293526696,
+            298509763
+        ],
+        "useMouse": true,
+        "use3dPhysics": false,
+        "transparentCanvas": false,
+        "resolutionMode": "AUTO",
+        "loadingScreenScript": null,
+        "useGamepads": true,
+        "engineV2": true,
+        "editor": {},
+        "libraries": []
+    },
+    "scenes": [
+        {
+            "name": "Untitled",
+            "url": "scenes/untitled.json"
+        }
+    ],
+    "assets": {
+        "293523809": {
+            "name": "sky_negy.png",
+            "type": "texture",
+            "file": {
+                "filename": "sky_negy.png",
+                "hash": "ff5cfefbc0d5d485bf9a0b9a31b25810",
+                "size": 152642,
+                "variants": {},
+                "url": "assets/Skybox/sky_negy.png"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": true,
+                "mipmaps": true,
+                "srgb": false
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "293523809"
+        },
+        "293523810": {
+            "name": "sky_posx.png",
+            "type": "texture",
+            "file": {
+                "filename": "sky_posx.png",
+                "hash": "bb45a6c2eed8c3763777eaed6f44527f",
+                "size": 172680,
+                "variants": {},
+                "url": "assets/Skybox/sky_posx.png"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": true,
+                "mipmaps": true,
+                "srgb": false
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "293523810"
+        },
+        "293523811": {
+            "name": "sky_posz.png",
+            "type": "texture",
+            "file": {
+                "filename": "sky_posz.png",
+                "hash": "53a9aab04b23a2e8f7be2d99115ca09d",
+                "size": 198593,
+                "variants": {},
+                "url": "assets/Skybox/sky_posz.png"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": true,
+                "mipmaps": true,
+                "srgb": false
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "293523811"
+        },
+        "293523812": {
+            "name": "sky_negz.png",
+            "type": "texture",
+            "file": {
+                "filename": "sky_negz.png",
+                "hash": "2be10e522c5e12bc0b791b48181895b9",
+                "size": 147065,
+                "variants": {},
+                "url": "assets/Skybox/sky_negz.png"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": true,
+                "mipmaps": true,
+                "srgb": false
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "293523812"
+        },
+        "293523813": {
+            "name": "sky",
+            "type": "cubemap",
+            "file": {
+                "filename": "sky.png",
+                "size": 147883,
+                "hash": "9a07d61f34e67a5e96fb6e579ce5c813",
+                "url": "assets/Skybox/sky.png"
+            },
+            "data": {
+                "name": "New Cubemap",
+                "textures": [
+                    293523810,
+                    293523814,
+                    293523815,
+                    293523809,
+                    293523811,
+                    293523812
+                ],
+                "minFilter": 5,
+                "magFilter": 1,
+                "anisotropy": 1,
+                "rgbm": true
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "293523813"
+        },
+        "293523814": {
+            "name": "sky_negx.png",
+            "type": "texture",
+            "file": {
+                "filename": "sky_negx.png",
+                "hash": "34f64e48aa3125598094e24eeb02d574",
+                "size": 155167,
+                "variants": {},
+                "url": "assets/Skybox/sky_negx.png"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": true,
+                "mipmaps": true,
+                "srgb": false
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "293523814"
+        },
+        "293523815": {
+            "name": "sky_posy.png",
+            "type": "texture",
+            "file": {
+                "filename": "sky_posy.png",
+                "hash": "f11af8966b2e0fe99e343108d777403d",
+                "size": 170046,
+                "variants": {},
+                "url": "assets/Skybox/sky_posy.png"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": true,
+                "mipmaps": true,
+                "srgb": false
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "293523815"
+        },
+        "293526548": {
+            "name": "ammo.js",
+            "type": "script",
+            "file": {
+                "filename": "ammo.js",
+                "size": 1895438,
+                "hash": "34480c72ed787337db20c105cb9ba69d",
+                "url": "assets/ammo.js/ammo.js"
+            },
+            "data": {
+                "order": 100,
+                "scripts": {},
+                "loadingType": 0
+            },
+            "preload": false,
+            "tags": [],
+            "i18n": {},
+            "id": "293526548"
+        },
+        "293526549": {
+            "name": "ammo.wasm.js",
+            "type": "script",
+            "file": {
+                "filename": "ammo.wasm.js",
+                "size": 391789,
+                "hash": "6b7ab3989e4f9f17c86e44380f9181c6",
+                "url": "assets/ammo.js/ammo.wasm.js"
+            },
+            "data": {
+                "order": 100,
+                "scripts": {},
+                "loadingType": 0
+            },
+            "preload": false,
+            "tags": [],
+            "i18n": {},
+            "id": "293526549"
+        },
+        "293526550": {
+            "name": "ammo.wasm.wasm",
+            "type": "wasm",
+            "file": {
+                "filename": "ammo.wasm.wasm",
+                "size": 659433,
+                "hash": "a6819ea71a53e67f1dfe3e42957c2971",
+                "url": "assets/ammo.js/ammo.wasm.wasm"
+            },
+            "data": {
+                "moduleName": "Ammo",
+                "glueScriptId": 293526549,
+                "fallbackScriptId": 293526548,
+                "loadingType": 0
+            },
+            "preload": false,
+            "tags": [],
+            "i18n": {},
+            "id": "293526550"
+        },
+        "293526625": {
+            "name": "New Material",
+            "type": "material",
+            "file": null,
+            "data": {
+                "ambient": [
+                    0.21568627450980393,
+                    0.1411764705882353,
+                    0.1411764705882353
+                ],
+                "aoMap": null,
+                "aoMapChannel": "r",
+                "aoMapUv": 0,
+                "aoMapTiling": [
+                    1,
+                    1
+                ],
+                "aoMapOffset": [
+                    0,
+                    0
+                ],
+                "aoMapRotation": 0,
+                "aoIntensity": 1,
+                "diffuse": [
+                    0.803921568627451,
+                    0.1450980392156863,
+                    0.1450980392156863
+                ],
+                "diffuseMap": null,
+                "diffuseMapChannel": "rgb",
+                "diffuseMapUv": 0,
+                "diffuseMapTiling": [
+                    1,
+                    1
+                ],
+                "diffuseMapOffset": [
+                    0,
+                    0
+                ],
+                "diffuseMapRotation": 0,
+                "specular": [
+                    0,
+                    0,
+                    0
+                ],
+                "specularMap": null,
+                "specularMapChannel": "rgb",
+                "specularMapUv": 0,
+                "specularMapTiling": [
+                    1,
+                    1
+                ],
+                "specularMapOffset": [
+                    0,
+                    0
+                ],
+                "specularMapRotation": 0,
+                "specularAntialias": true,
+                "occludeSpecular": 1,
+                "specularityFactor": 1,
+                "specularityFactorMap": null,
+                "specularityFactorMapChannel": "r",
+                "specularityFactorMapUv": 0,
+                "specularityFactorMapTiling": [
+                    1,
+                    1
+                ],
+                "specularityFactorMapOffset": [
+                    0,
+                    0
+                ],
+                "specularityFactorMapRotation": 0,
+                "enableGGXSpecular": false,
+                "anisotropyMap": null,
+                "anisotropyMapUv": 0,
+                "anisotropyMapTiling": [
+                    1,
+                    1
+                ],
+                "anisotropyMapOffset": [
+                    0,
+                    0
+                ],
+                "anisotropyMapRotation": 0,
+                "anisotropyIntensity": 0,
+                "anisotropyRotation": 0,
+                "useMetalness": true,
+                "metalness": 0,
+                "metalnessMap": null,
+                "metalnessMapChannel": "r",
+                "metalnessMapUv": 0,
+                "metalnessMapTiling": [
+                    1,
+                    1
+                ],
+                "metalnessMapOffset": [
+                    0,
+                    0
+                ],
+                "metalnessMapRotation": 0,
+                "useMetalnessSpecularColor": false,
+                "conserveEnergy": true,
+                "shininess": 25,
+                "glossMap": null,
+                "glossMapChannel": "r",
+                "glossMapUv": 0,
+                "glossMapTiling": [
+                    1,
+                    1
+                ],
+                "glossMapOffset": [
+                    0,
+                    0
+                ],
+                "glossMapRotation": 0,
+                "glossInvert": false,
+                "clearCoat": 0,
+                "clearCoatMap": null,
+                "clearCoatMapChannel": "r",
+                "clearCoatMapUv": 0,
+                "clearCoatMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatMapRotation": 0,
+                "clearCoatVertexColor": false,
+                "clearCoatVertexColorChannel": "r",
+                "clearCoatGloss": 1,
+                "clearCoatGlossMap": null,
+                "clearCoatGlossMapChannel": "r",
+                "clearCoatGlossMapUv": 0,
+                "clearCoatGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatGlossMapRotation": 0,
+                "clearCoatGlossVertexColor": false,
+                "clearCoatGlossVertexColorChannel": "r",
+                "clearCoatBumpiness": 1,
+                "clearCoatGlossInvert": false,
+                "clearCoatNormalMap": null,
+                "clearCoatNormalMapUv": 0,
+                "clearCoatNormalMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatNormalMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatNormalMapRotation": 0,
+                "useSheen": false,
+                "sheen": [
+                    0,
+                    0,
+                    0
+                ],
+                "sheenMap": null,
+                "sheenMapChannel": "rgb",
+                "sheenMapUv": 0,
+                "sheenMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenMapRotation": 0,
+                "sheenGloss": 0,
+                "sheenGlossMap": null,
+                "sheenGlossMapChannel": "r",
+                "sheenGlossMapUv": 0,
+                "sheenGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenGlossMapRotation": 0,
+                "sheenGlossInvert": false,
+                "emissive": [
+                    0,
+                    0,
+                    0
+                ],
+                "emissiveMap": null,
+                "emissiveMapChannel": "rgb",
+                "emissiveMapUv": 0,
+                "emissiveMapTiling": [
+                    1,
+                    1
+                ],
+                "emissiveMapOffset": [
+                    0,
+                    0
+                ],
+                "emissiveMapRotation": 0,
+                "emissiveIntensity": 1,
+                "normalMap": null,
+                "normalMapUv": 0,
+                "normalMapTiling": [
+                    1,
+                    1
+                ],
+                "normalMapOffset": [
+                    0,
+                    0
+                ],
+                "normalMapRotation": 0,
+                "bumpMapFactor": 1,
+                "useDynamicRefraction": false,
+                "refraction": 0,
+                "refractionMap": null,
+                "refractionMapChannel": "r",
+                "refractionMapUv": 0,
+                "refractionMapTiling": [
+                    1,
+                    1
+                ],
+                "refractionMapOffset": [
+                    0,
+                    0
+                ],
+                "refractionMapRotation": 0,
+                "refractionVertexColor": false,
+                "refractionVertexColorChannel": "r",
+                "refractionIndex": 0.6666666666666666,
+                "dispersion": 0,
+                "thickness": 0,
+                "thicknessMap": null,
+                "thicknessMapChannel": "r",
+                "thicknessMapUv": 0,
+                "thicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "thicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "thicknessMapRotation": 0,
+                "thicknessVertexColor": false,
+                "thicknessVertexColorChannel": "r",
+                "attenuation": [
+                    1,
+                    1,
+                    1
+                ],
+                "attenuationDistance": 0,
+                "useIridescence": false,
+                "iridescence": 0,
+                "iridescenceMap": null,
+                "iridescenceMapChannel": "r",
+                "iridescenceMapUv": 0,
+                "iridescenceMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceMapRotation": 0,
+                "iridescenceRefractionIndex": 0.667,
+                "iridescenceThicknessMap": null,
+                "iridescenceThicknessMapChannel": "r",
+                "iridescenceThicknessMapUv": 0,
+                "iridescenceThicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceThicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceThicknessMapRotation": 0,
+                "iridescenceThicknessMin": 0,
+                "iridescenceThicknessMax": 0,
+                "heightMap": null,
+                "heightMapChannel": "r",
+                "heightMapUv": 0,
+                "heightMapTiling": [
+                    1,
+                    1
+                ],
+                "heightMapOffset": [
+                    0,
+                    0
+                ],
+                "heightMapRotation": 0,
+                "heightMapFactor": 1,
+                "alphaToCoverage": false,
+                "alphaTest": 0,
+                "alphaFade": 1,
+                "opacity": 1,
+                "opacityMap": null,
+                "opacityMapChannel": "r",
+                "opacityMapUv": 0,
+                "opacityMapTiling": [
+                    1,
+                    1
+                ],
+                "opacityMapOffset": [
+                    0,
+                    0
+                ],
+                "opacityMapRotation": 0,
+                "opacityFadesSpecular": true,
+                "opacityDither": "bayer8",
+                "opacityShadowDither": "bayer8",
+                "reflectivity": 1,
+                "sphereMap": null,
+                "cubeMap": null,
+                "cubeMapProjection": 0,
+                "cubeMapProjectionBox": {
+                    "center": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "halfExtents": [
+                        0.5,
+                        0.5,
+                        0.5
+                    ]
+                },
+                "lightMap": null,
+                "lightMapChannel": "rgb",
+                "lightMapUv": 0,
+                "lightMapTiling": [
+                    1,
+                    1
+                ],
+                "lightMapOffset": [
+                    0,
+                    0
+                ],
+                "lightMapRotation": 0,
+                "depthTest": true,
+                "depthWrite": true,
+                "cull": 1,
+                "blendType": 3,
+                "useFog": true,
+                "useLighting": true,
+                "useSkybox": true,
+                "useTonemap": true,
+                "vertexColorGamma": false,
+                "twoSidedLighting": false,
+                "ambientTint": true,
+                "diffuseTint": true,
+                "anisotropy": 0,
+                "emissiveTint": true,
+                "metalnessTint": true,
+                "sheenTint": true,
+                "sheenGlossTint": true,
+                "useGammaTonemap": true,
+                "shader": "blinn",
+                "alphaDither": 1
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "293526625"
+        },
+        "293526696": {
+            "name": "movement.js",
+            "type": "script",
+            "file": {
+                "filename": "movement.js",
+                "size": 1873,
+                "hash": "be00f65f64f404d1b3f8750a065d97bb",
+                "url": "scripts/movement.js"
+            },
+            "data": {
+                "scripts": {
+                    "movement": {
+                        "attributesOrder": [
+                            "speed",
+                            "mouseSensitivity",
+                            "camera"
+                        ],
+                        "attributes": {
+                            "speed": {
+                                "type": "number",
+                                "default": 50
+                            },
+                            "mouseSensitivity": {
+                                "type": "number",
+                                "default": 0.2
+                            },
+                            "camera": {
+                                "type": "entity"
+                            }
+                        }
+                    }
+                },
+                "loading": false,
+                "loadingType": 0
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "293526696"
+        },
+        "293527066": {
+            "name": "New Material",
+            "type": "material",
+            "file": null,
+            "data": {
+                "ambient": [
+                    0,
+                    0.7490196078431373,
+                    1
+                ],
+                "aoMap": null,
+                "aoMapChannel": "r",
+                "aoMapUv": 0,
+                "aoMapTiling": [
+                    1,
+                    1
+                ],
+                "aoMapOffset": [
+                    0,
+                    0
+                ],
+                "aoMapRotation": 0,
+                "aoIntensity": 6.24,
+                "diffuse": [
+                    1,
+                    1,
+                    1
+                ],
+                "diffuseMap": null,
+                "diffuseMapChannel": "rgb",
+                "diffuseMapUv": 0,
+                "diffuseMapTiling": [
+                    1,
+                    1
+                ],
+                "diffuseMapOffset": [
+                    0,
+                    0
+                ],
+                "diffuseMapRotation": 0,
+                "specular": [
+                    0,
+                    0,
+                    0
+                ],
+                "specularMap": null,
+                "specularMapChannel": "rgb",
+                "specularMapUv": 0,
+                "specularMapTiling": [
+                    1,
+                    1
+                ],
+                "specularMapOffset": [
+                    0,
+                    0
+                ],
+                "specularMapRotation": 0,
+                "specularAntialias": true,
+                "occludeSpecular": 1,
+                "specularityFactor": 1,
+                "specularityFactorMap": null,
+                "specularityFactorMapChannel": "r",
+                "specularityFactorMapUv": 0,
+                "specularityFactorMapTiling": [
+                    1,
+                    1
+                ],
+                "specularityFactorMapOffset": [
+                    0,
+                    0
+                ],
+                "specularityFactorMapRotation": 0,
+                "enableGGXSpecular": false,
+                "anisotropyMap": null,
+                "anisotropyMapUv": 0,
+                "anisotropyMapTiling": [
+                    1,
+                    1
+                ],
+                "anisotropyMapOffset": [
+                    0,
+                    0
+                ],
+                "anisotropyMapRotation": 0,
+                "anisotropyIntensity": 0,
+                "anisotropyRotation": 0,
+                "useMetalness": true,
+                "metalness": 0,
+                "metalnessMap": null,
+                "metalnessMapChannel": "r",
+                "metalnessMapUv": 0,
+                "metalnessMapTiling": [
+                    1,
+                    1
+                ],
+                "metalnessMapOffset": [
+                    0,
+                    0
+                ],
+                "metalnessMapRotation": 0,
+                "useMetalnessSpecularColor": false,
+                "conserveEnergy": true,
+                "shininess": 25,
+                "glossMap": null,
+                "glossMapChannel": "r",
+                "glossMapUv": 0,
+                "glossMapTiling": [
+                    1,
+                    1
+                ],
+                "glossMapOffset": [
+                    0,
+                    0
+                ],
+                "glossMapRotation": 0,
+                "glossInvert": false,
+                "clearCoat": 0,
+                "clearCoatMap": null,
+                "clearCoatMapChannel": "r",
+                "clearCoatMapUv": 0,
+                "clearCoatMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatMapRotation": 0,
+                "clearCoatVertexColor": false,
+                "clearCoatVertexColorChannel": "r",
+                "clearCoatGloss": 1,
+                "clearCoatGlossMap": null,
+                "clearCoatGlossMapChannel": "r",
+                "clearCoatGlossMapUv": 0,
+                "clearCoatGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatGlossMapRotation": 0,
+                "clearCoatGlossVertexColor": false,
+                "clearCoatGlossVertexColorChannel": "r",
+                "clearCoatBumpiness": 1,
+                "clearCoatGlossInvert": false,
+                "clearCoatNormalMap": null,
+                "clearCoatNormalMapUv": 0,
+                "clearCoatNormalMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatNormalMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatNormalMapRotation": 0,
+                "useSheen": false,
+                "sheen": [
+                    0,
+                    0,
+                    0
+                ],
+                "sheenMap": null,
+                "sheenMapChannel": "rgb",
+                "sheenMapUv": 0,
+                "sheenMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenMapRotation": 0,
+                "sheenGloss": 0,
+                "sheenGlossMap": null,
+                "sheenGlossMapChannel": "r",
+                "sheenGlossMapUv": 0,
+                "sheenGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenGlossMapRotation": 0,
+                "sheenGlossInvert": false,
+                "emissive": [
+                    0,
+                    0,
+                    0
+                ],
+                "emissiveMap": null,
+                "emissiveMapChannel": "rgb",
+                "emissiveMapUv": 0,
+                "emissiveMapTiling": [
+                    1,
+                    1
+                ],
+                "emissiveMapOffset": [
+                    0,
+                    0
+                ],
+                "emissiveMapRotation": 0,
+                "emissiveIntensity": 1,
+                "normalMap": null,
+                "normalMapUv": 0,
+                "normalMapTiling": [
+                    1,
+                    1
+                ],
+                "normalMapOffset": [
+                    0,
+                    0
+                ],
+                "normalMapRotation": 0,
+                "bumpMapFactor": 1,
+                "useDynamicRefraction": false,
+                "refraction": 0,
+                "refractionMap": null,
+                "refractionMapChannel": "r",
+                "refractionMapUv": 0,
+                "refractionMapTiling": [
+                    1,
+                    1
+                ],
+                "refractionMapOffset": [
+                    0,
+                    0
+                ],
+                "refractionMapRotation": 0,
+                "refractionVertexColor": false,
+                "refractionVertexColorChannel": "r",
+                "refractionIndex": 0.6666666666666666,
+                "dispersion": 0,
+                "thickness": 0,
+                "thicknessMap": null,
+                "thicknessMapChannel": "r",
+                "thicknessMapUv": 0,
+                "thicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "thicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "thicknessMapRotation": 0,
+                "thicknessVertexColor": false,
+                "thicknessVertexColorChannel": "r",
+                "attenuation": [
+                    1,
+                    1,
+                    1
+                ],
+                "attenuationDistance": 0,
+                "useIridescence": false,
+                "iridescence": 0,
+                "iridescenceMap": null,
+                "iridescenceMapChannel": "r",
+                "iridescenceMapUv": 0,
+                "iridescenceMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceMapRotation": 0,
+                "iridescenceRefractionIndex": 0.667,
+                "iridescenceThicknessMap": null,
+                "iridescenceThicknessMapChannel": "r",
+                "iridescenceThicknessMapUv": 0,
+                "iridescenceThicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceThicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceThicknessMapRotation": 0,
+                "iridescenceThicknessMin": 0,
+                "iridescenceThicknessMax": 0,
+                "heightMap": null,
+                "heightMapChannel": "r",
+                "heightMapUv": 0,
+                "heightMapTiling": [
+                    1,
+                    1
+                ],
+                "heightMapOffset": [
+                    0,
+                    0
+                ],
+                "heightMapRotation": 0,
+                "heightMapFactor": 1,
+                "alphaToCoverage": false,
+                "alphaTest": 0,
+                "alphaFade": 1,
+                "opacity": 1,
+                "opacityMap": null,
+                "opacityMapChannel": "r",
+                "opacityMapUv": 0,
+                "opacityMapTiling": [
+                    1,
+                    1
+                ],
+                "opacityMapOffset": [
+                    0,
+                    0
+                ],
+                "opacityMapRotation": 0,
+                "opacityFadesSpecular": true,
+                "opacityDither": "none",
+                "opacityShadowDither": "none",
+                "reflectivity": 1,
+                "sphereMap": null,
+                "cubeMap": null,
+                "cubeMapProjection": 0,
+                "cubeMapProjectionBox": {
+                    "center": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "halfExtents": [
+                        0.5,
+                        0.5,
+                        0.5
+                    ]
+                },
+                "lightMap": null,
+                "lightMapChannel": "rgb",
+                "lightMapUv": 0,
+                "lightMapTiling": [
+                    1,
+                    1
+                ],
+                "lightMapOffset": [
+                    0,
+                    0
+                ],
+                "lightMapRotation": 0,
+                "depthTest": true,
+                "depthWrite": true,
+                "cull": 1,
+                "blendType": 3,
+                "useFog": true,
+                "useLighting": true,
+                "useSkybox": true,
+                "useTonemap": true,
+                "vertexColorGamma": false,
+                "twoSidedLighting": false,
+                "ambientTint": true,
+                "diffuseTint": true,
+                "anisotropy": 0,
+                "emissiveTint": true,
+                "metalnessTint": true,
+                "sheenTint": true,
+                "sheenGlossTint": true,
+                "useGammaTonemap": true,
+                "shader": "blinn",
+                "alphaDither": 1
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "293527066"
+        },
+        "298509763": {
+            "name": "body.js",
+            "type": "script",
+            "file": {
+                "filename": "body.js",
+                "size": 1811,
+                "hash": "d4b9d75abe9f174773679d873e46b4e3",
+                "url": "scripts/body.js"
+            },
+            "data": {
+                "scripts": {
+                    "body": {
+                        "attributesOrder": [
+                            "speed",
+                            "mouseSensitivity",
+                            "camera"
+                        ],
+                        "attributes": {
+                            "speed": {
+                                "type": "number",
+                                "default": 10
+                            },
+                            "mouseSensitivity": {
+                                "type": "number",
+                                "default": 0.2
+                            },
+                            "camera": {
+                                "type": "entity"
+                            }
+                        }
+                    }
+                },
+                "loading": false,
+                "loadingType": 0
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298509763"
+        },
+        "298948321": {
+            "name": "Material_-2147483616",
+            "type": "material",
+            "file": null,
+            "data": {
+                "blendType": 3,
+                "cull": 0,
+                "useLighting": false,
+                "twoSidedLighting": true,
+                "useMetalness": false,
+                "useMetalnessSpecularColor": false,
+                "depthWrite": true,
+                "glossInvert": false,
+                "clearCoatGlossInvert": false,
+                "sheenGlossInvert": false,
+                "useDynamicRefraction": false,
+                "useSheen": false,
+                "specularTint": false,
+                "useIridescence": false,
+                "diffuseVertexColor": false,
+                "diffuseVertexColorChannel": "rgb",
+                "emissiveVertexColor": true,
+                "emissiveVertexColorChannel": "rgb",
+                "specularVertexColor": false,
+                "specularVertexColorChannel": "rgb",
+                "metalness": 1,
+                "shininess": 0,
+                "opacity": 1,
+                "bumpMapFactor": 1,
+                "reflectivity": 1,
+                "alphaTest": 0,
+                "clearCoat": 0,
+                "clearCoatGloss": 1,
+                "clearCoatBumpiness": 1,
+                "specularityFactor": 1,
+                "refractionIndex": 0.666667,
+                "refraction": 0,
+                "sheenGloss": 0,
+                "thickness": 0,
+                "attenuationDistance": 0,
+                "emissiveIntensity": 1,
+                "iridescence": 0,
+                "iridescenceRefractionIndex": 0.666667,
+                "iridescenceThicknessMin": 0,
+                "iridescenceThicknessMax": 0,
+                "ambientTint": true,
+                "diffuseTint": true,
+                "emissiveTint": true,
+                "metalnessTint": true,
+                "sheenTint": true,
+                "sheenGlossTint": true,
+                "ambient": [
+                    1,
+                    1,
+                    1
+                ],
+                "diffuse": [
+                    0,
+                    0,
+                    0
+                ],
+                "emissive": [
+                    1,
+                    1,
+                    1
+                ],
+                "specular": [
+                    0,
+                    0,
+                    0
+                ],
+                "sheen": [
+                    1,
+                    1,
+                    1
+                ],
+                "attenuation": [
+                    1,
+                    1,
+                    1
+                ],
+                "emissiveMap": 298948331,
+                "opacityMap": 298948331,
+                "opacityMapChannel": "a",
+                "aoMap": null,
+                "aoMapChannel": "r",
+                "aoMapUv": 0,
+                "aoMapTiling": [
+                    1,
+                    1
+                ],
+                "aoMapOffset": [
+                    0,
+                    0
+                ],
+                "aoMapRotation": 0,
+                "aoIntensity": 1,
+                "diffuseMap": null,
+                "diffuseMapChannel": "rgb",
+                "diffuseMapUv": 0,
+                "diffuseMapTiling": [
+                    1,
+                    1
+                ],
+                "diffuseMapOffset": [
+                    0,
+                    0
+                ],
+                "diffuseMapRotation": 0,
+                "specularMap": null,
+                "specularMapChannel": "rgb",
+                "specularMapUv": 0,
+                "specularMapTiling": [
+                    1,
+                    1
+                ],
+                "specularMapOffset": [
+                    0,
+                    0
+                ],
+                "specularMapRotation": 0,
+                "specularAntialias": true,
+                "occludeSpecular": 1,
+                "specularityFactorMap": null,
+                "specularityFactorMapChannel": "r",
+                "specularityFactorMapUv": 0,
+                "specularityFactorMapTiling": [
+                    1,
+                    1
+                ],
+                "specularityFactorMapOffset": [
+                    0,
+                    0
+                ],
+                "specularityFactorMapRotation": 0,
+                "enableGGXSpecular": false,
+                "anisotropyMap": null,
+                "anisotropyMapUv": 0,
+                "anisotropyMapTiling": [
+                    1,
+                    1
+                ],
+                "anisotropyMapOffset": [
+                    0,
+                    0
+                ],
+                "anisotropyMapRotation": 0,
+                "anisotropyIntensity": 0,
+                "anisotropyRotation": 0,
+                "metalnessMap": null,
+                "metalnessMapChannel": "r",
+                "metalnessMapUv": 0,
+                "metalnessMapTiling": [
+                    1,
+                    1
+                ],
+                "metalnessMapOffset": [
+                    0,
+                    0
+                ],
+                "metalnessMapRotation": 0,
+                "conserveEnergy": true,
+                "glossMap": null,
+                "glossMapChannel": "r",
+                "glossMapUv": 0,
+                "glossMapTiling": [
+                    1,
+                    1
+                ],
+                "glossMapOffset": [
+                    0,
+                    0
+                ],
+                "glossMapRotation": 0,
+                "clearCoatMap": null,
+                "clearCoatMapChannel": "r",
+                "clearCoatMapUv": 0,
+                "clearCoatMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatMapRotation": 0,
+                "clearCoatVertexColor": false,
+                "clearCoatVertexColorChannel": "r",
+                "clearCoatGlossMap": null,
+                "clearCoatGlossMapChannel": "r",
+                "clearCoatGlossMapUv": 0,
+                "clearCoatGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatGlossMapRotation": 0,
+                "clearCoatGlossVertexColor": false,
+                "clearCoatGlossVertexColorChannel": "r",
+                "clearCoatNormalMap": null,
+                "clearCoatNormalMapUv": 0,
+                "clearCoatNormalMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatNormalMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatNormalMapRotation": 0,
+                "sheenMap": null,
+                "sheenMapChannel": "rgb",
+                "sheenMapUv": 0,
+                "sheenMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenMapRotation": 0,
+                "sheenGlossMap": null,
+                "sheenGlossMapChannel": "r",
+                "sheenGlossMapUv": 0,
+                "sheenGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenGlossMapRotation": 0,
+                "emissiveMapChannel": "rgb",
+                "emissiveMapUv": 0,
+                "emissiveMapTiling": [
+                    1,
+                    1
+                ],
+                "emissiveMapOffset": [
+                    0,
+                    0
+                ],
+                "emissiveMapRotation": 0,
+                "normalMap": null,
+                "normalMapUv": 0,
+                "normalMapTiling": [
+                    1,
+                    1
+                ],
+                "normalMapOffset": [
+                    0,
+                    0
+                ],
+                "normalMapRotation": 0,
+                "refractionMap": null,
+                "refractionMapChannel": "r",
+                "refractionMapUv": 0,
+                "refractionMapTiling": [
+                    1,
+                    1
+                ],
+                "refractionMapOffset": [
+                    0,
+                    0
+                ],
+                "refractionMapRotation": 0,
+                "refractionVertexColor": false,
+                "refractionVertexColorChannel": "r",
+                "dispersion": 0,
+                "thicknessMap": null,
+                "thicknessMapChannel": "r",
+                "thicknessMapUv": 0,
+                "thicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "thicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "thicknessMapRotation": 0,
+                "thicknessVertexColor": false,
+                "thicknessVertexColorChannel": "r",
+                "iridescenceMap": null,
+                "iridescenceMapChannel": "r",
+                "iridescenceMapUv": 0,
+                "iridescenceMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceMapRotation": 0,
+                "iridescenceThicknessMap": null,
+                "iridescenceThicknessMapChannel": "r",
+                "iridescenceThicknessMapUv": 0,
+                "iridescenceThicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceThicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceThicknessMapRotation": 0,
+                "heightMap": null,
+                "heightMapChannel": "r",
+                "heightMapUv": 0,
+                "heightMapTiling": [
+                    1,
+                    1
+                ],
+                "heightMapOffset": [
+                    0,
+                    0
+                ],
+                "heightMapRotation": 0,
+                "heightMapFactor": 1,
+                "alphaToCoverage": false,
+                "alphaFade": 1,
+                "alphaDither": 1,
+                "opacityMapUv": 0,
+                "opacityMapTiling": [
+                    1,
+                    1
+                ],
+                "opacityMapOffset": [
+                    0,
+                    0
+                ],
+                "opacityMapRotation": 0,
+                "opacityFadesSpecular": true,
+                "opacityDither": "none",
+                "opacityShadowDither": "none",
+                "sphereMap": null,
+                "cubeMap": null,
+                "cubeMapProjection": 0,
+                "cubeMapProjectionBox": {
+                    "center": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "halfExtents": [
+                        0.5,
+                        0.5,
+                        0.5
+                    ]
+                },
+                "lightMap": null,
+                "lightMapChannel": "rgb",
+                "lightMapUv": 0,
+                "lightMapTiling": [
+                    1,
+                    1
+                ],
+                "lightMapOffset": [
+                    0,
+                    0
+                ],
+                "lightMapRotation": 0,
+                "depthTest": true,
+                "useFog": true,
+                "useSkybox": true,
+                "useTonemap": true,
+                "vertexColorGamma": false,
+                "anisotropy": 0,
+                "useGammaTonemap": true,
+                "shader": "blinn"
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948321"
+        },
+        "298948322": {
+            "name": "baked_Material_-2147483252",
+            "type": "material",
+            "file": null,
+            "data": {
+                "blendType": 3,
+                "cull": 1,
+                "useLighting": false,
+                "twoSidedLighting": false,
+                "useMetalness": false,
+                "useMetalnessSpecularColor": false,
+                "depthWrite": true,
+                "glossInvert": false,
+                "clearCoatGlossInvert": false,
+                "sheenGlossInvert": false,
+                "useDynamicRefraction": false,
+                "useSheen": false,
+                "specularTint": false,
+                "useIridescence": false,
+                "diffuseVertexColor": false,
+                "diffuseVertexColorChannel": "rgb",
+                "emissiveVertexColor": true,
+                "emissiveVertexColorChannel": "rgb",
+                "specularVertexColor": false,
+                "specularVertexColorChannel": "rgb",
+                "metalness": 1,
+                "shininess": 0,
+                "opacity": 1,
+                "bumpMapFactor": 1,
+                "reflectivity": 1,
+                "alphaTest": 0,
+                "clearCoat": 0,
+                "clearCoatGloss": 1,
+                "clearCoatBumpiness": 1,
+                "specularityFactor": 1,
+                "refractionIndex": 0.666667,
+                "refraction": 0,
+                "sheenGloss": 0,
+                "thickness": 0,
+                "attenuationDistance": 0,
+                "emissiveIntensity": 1,
+                "iridescence": 0,
+                "iridescenceRefractionIndex": 0.666667,
+                "iridescenceThicknessMin": 0,
+                "iridescenceThicknessMax": 0,
+                "ambientTint": true,
+                "diffuseTint": true,
+                "emissiveTint": true,
+                "metalnessTint": true,
+                "sheenTint": true,
+                "sheenGlossTint": true,
+                "ambient": [
+                    1,
+                    1,
+                    1
+                ],
+                "diffuse": [
+                    0,
+                    0,
+                    0
+                ],
+                "emissive": [
+                    1,
+                    1,
+                    1
+                ],
+                "specular": [
+                    0,
+                    0,
+                    0
+                ],
+                "sheen": [
+                    1,
+                    1,
+                    1
+                ],
+                "attenuation": [
+                    1,
+                    1,
+                    1
+                ],
+                "emissiveMap": 298948330,
+                "opacityMap": 298948330,
+                "opacityMapChannel": "a",
+                "aoMap": null,
+                "aoMapChannel": "r",
+                "aoMapUv": 0,
+                "aoMapTiling": [
+                    1,
+                    1
+                ],
+                "aoMapOffset": [
+                    0,
+                    0
+                ],
+                "aoMapRotation": 0,
+                "aoIntensity": 1,
+                "diffuseMap": null,
+                "diffuseMapChannel": "rgb",
+                "diffuseMapUv": 0,
+                "diffuseMapTiling": [
+                    1,
+                    1
+                ],
+                "diffuseMapOffset": [
+                    0,
+                    0
+                ],
+                "diffuseMapRotation": 0,
+                "specularMap": null,
+                "specularMapChannel": "rgb",
+                "specularMapUv": 0,
+                "specularMapTiling": [
+                    1,
+                    1
+                ],
+                "specularMapOffset": [
+                    0,
+                    0
+                ],
+                "specularMapRotation": 0,
+                "specularAntialias": true,
+                "occludeSpecular": 1,
+                "specularityFactorMap": null,
+                "specularityFactorMapChannel": "r",
+                "specularityFactorMapUv": 0,
+                "specularityFactorMapTiling": [
+                    1,
+                    1
+                ],
+                "specularityFactorMapOffset": [
+                    0,
+                    0
+                ],
+                "specularityFactorMapRotation": 0,
+                "enableGGXSpecular": false,
+                "anisotropyMap": null,
+                "anisotropyMapUv": 0,
+                "anisotropyMapTiling": [
+                    1,
+                    1
+                ],
+                "anisotropyMapOffset": [
+                    0,
+                    0
+                ],
+                "anisotropyMapRotation": 0,
+                "anisotropyIntensity": 0,
+                "anisotropyRotation": 0,
+                "metalnessMap": null,
+                "metalnessMapChannel": "r",
+                "metalnessMapUv": 0,
+                "metalnessMapTiling": [
+                    1,
+                    1
+                ],
+                "metalnessMapOffset": [
+                    0,
+                    0
+                ],
+                "metalnessMapRotation": 0,
+                "conserveEnergy": true,
+                "glossMap": null,
+                "glossMapChannel": "r",
+                "glossMapUv": 0,
+                "glossMapTiling": [
+                    1,
+                    1
+                ],
+                "glossMapOffset": [
+                    0,
+                    0
+                ],
+                "glossMapRotation": 0,
+                "clearCoatMap": null,
+                "clearCoatMapChannel": "r",
+                "clearCoatMapUv": 0,
+                "clearCoatMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatMapRotation": 0,
+                "clearCoatVertexColor": false,
+                "clearCoatVertexColorChannel": "r",
+                "clearCoatGlossMap": null,
+                "clearCoatGlossMapChannel": "r",
+                "clearCoatGlossMapUv": 0,
+                "clearCoatGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatGlossMapRotation": 0,
+                "clearCoatGlossVertexColor": false,
+                "clearCoatGlossVertexColorChannel": "r",
+                "clearCoatNormalMap": null,
+                "clearCoatNormalMapUv": 0,
+                "clearCoatNormalMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatNormalMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatNormalMapRotation": 0,
+                "sheenMap": null,
+                "sheenMapChannel": "rgb",
+                "sheenMapUv": 0,
+                "sheenMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenMapRotation": 0,
+                "sheenGlossMap": null,
+                "sheenGlossMapChannel": "r",
+                "sheenGlossMapUv": 0,
+                "sheenGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenGlossMapRotation": 0,
+                "emissiveMapChannel": "rgb",
+                "emissiveMapUv": 0,
+                "emissiveMapTiling": [
+                    1,
+                    1
+                ],
+                "emissiveMapOffset": [
+                    0,
+                    0
+                ],
+                "emissiveMapRotation": 0,
+                "normalMap": null,
+                "normalMapUv": 0,
+                "normalMapTiling": [
+                    1,
+                    1
+                ],
+                "normalMapOffset": [
+                    0,
+                    0
+                ],
+                "normalMapRotation": 0,
+                "refractionMap": null,
+                "refractionMapChannel": "r",
+                "refractionMapUv": 0,
+                "refractionMapTiling": [
+                    1,
+                    1
+                ],
+                "refractionMapOffset": [
+                    0,
+                    0
+                ],
+                "refractionMapRotation": 0,
+                "refractionVertexColor": false,
+                "refractionVertexColorChannel": "r",
+                "dispersion": 0,
+                "thicknessMap": null,
+                "thicknessMapChannel": "r",
+                "thicknessMapUv": 0,
+                "thicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "thicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "thicknessMapRotation": 0,
+                "thicknessVertexColor": false,
+                "thicknessVertexColorChannel": "r",
+                "iridescenceMap": null,
+                "iridescenceMapChannel": "r",
+                "iridescenceMapUv": 0,
+                "iridescenceMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceMapRotation": 0,
+                "iridescenceThicknessMap": null,
+                "iridescenceThicknessMapChannel": "r",
+                "iridescenceThicknessMapUv": 0,
+                "iridescenceThicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceThicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceThicknessMapRotation": 0,
+                "heightMap": null,
+                "heightMapChannel": "r",
+                "heightMapUv": 0,
+                "heightMapTiling": [
+                    1,
+                    1
+                ],
+                "heightMapOffset": [
+                    0,
+                    0
+                ],
+                "heightMapRotation": 0,
+                "heightMapFactor": 1,
+                "alphaToCoverage": false,
+                "alphaFade": 1,
+                "alphaDither": 1,
+                "opacityMapUv": 0,
+                "opacityMapTiling": [
+                    1,
+                    1
+                ],
+                "opacityMapOffset": [
+                    0,
+                    0
+                ],
+                "opacityMapRotation": 0,
+                "opacityFadesSpecular": true,
+                "opacityDither": "none",
+                "opacityShadowDither": "none",
+                "sphereMap": null,
+                "cubeMap": null,
+                "cubeMapProjection": 0,
+                "cubeMapProjectionBox": {
+                    "center": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "halfExtents": [
+                        0.5,
+                        0.5,
+                        0.5
+                    ]
+                },
+                "lightMap": null,
+                "lightMapChannel": "rgb",
+                "lightMapUv": 0,
+                "lightMapTiling": [
+                    1,
+                    1
+                ],
+                "lightMapOffset": [
+                    0,
+                    0
+                ],
+                "lightMapRotation": 0,
+                "depthTest": true,
+                "useFog": true,
+                "useSkybox": true,
+                "useTonemap": true,
+                "vertexColorGamma": false,
+                "anisotropy": 0,
+                "useGammaTonemap": true,
+                "shader": "blinn"
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948322"
+        },
+        "298948323": {
+            "name": "baked_Material_-2147480571",
+            "type": "material",
+            "file": null,
+            "data": {
+                "blendType": 3,
+                "cull": 1,
+                "useLighting": false,
+                "twoSidedLighting": false,
+                "useMetalness": false,
+                "useMetalnessSpecularColor": false,
+                "depthWrite": true,
+                "glossInvert": false,
+                "clearCoatGlossInvert": false,
+                "sheenGlossInvert": false,
+                "useDynamicRefraction": false,
+                "useSheen": false,
+                "specularTint": false,
+                "useIridescence": false,
+                "diffuseVertexColor": false,
+                "diffuseVertexColorChannel": "rgb",
+                "emissiveVertexColor": true,
+                "emissiveVertexColorChannel": "rgb",
+                "specularVertexColor": false,
+                "specularVertexColorChannel": "rgb",
+                "metalness": 1,
+                "shininess": 0,
+                "opacity": 1,
+                "bumpMapFactor": 1,
+                "reflectivity": 1,
+                "alphaTest": 0,
+                "clearCoat": 0,
+                "clearCoatGloss": 1,
+                "clearCoatBumpiness": 1,
+                "specularityFactor": 1,
+                "refractionIndex": 0.666667,
+                "refraction": 0,
+                "sheenGloss": 0,
+                "thickness": 0,
+                "attenuationDistance": 0,
+                "emissiveIntensity": 1,
+                "iridescence": 0,
+                "iridescenceRefractionIndex": 0.666667,
+                "iridescenceThicknessMin": 0,
+                "iridescenceThicknessMax": 0,
+                "ambientTint": true,
+                "diffuseTint": true,
+                "emissiveTint": true,
+                "metalnessTint": true,
+                "sheenTint": true,
+                "sheenGlossTint": true,
+                "ambient": [
+                    1,
+                    1,
+                    1
+                ],
+                "diffuse": [
+                    0,
+                    0,
+                    0
+                ],
+                "emissive": [
+                    1,
+                    1,
+                    1
+                ],
+                "specular": [
+                    0,
+                    0,
+                    0
+                ],
+                "sheen": [
+                    1,
+                    1,
+                    1
+                ],
+                "attenuation": [
+                    1,
+                    1,
+                    1
+                ],
+                "emissiveMap": 298948325,
+                "opacityMap": 298948325,
+                "opacityMapChannel": "a",
+                "aoMap": null,
+                "aoMapChannel": "r",
+                "aoMapUv": 0,
+                "aoMapTiling": [
+                    1,
+                    1
+                ],
+                "aoMapOffset": [
+                    0,
+                    0
+                ],
+                "aoMapRotation": 0,
+                "aoIntensity": 1,
+                "diffuseMap": null,
+                "diffuseMapChannel": "rgb",
+                "diffuseMapUv": 0,
+                "diffuseMapTiling": [
+                    1,
+                    1
+                ],
+                "diffuseMapOffset": [
+                    0,
+                    0
+                ],
+                "diffuseMapRotation": 0,
+                "specularMap": null,
+                "specularMapChannel": "rgb",
+                "specularMapUv": 0,
+                "specularMapTiling": [
+                    1,
+                    1
+                ],
+                "specularMapOffset": [
+                    0,
+                    0
+                ],
+                "specularMapRotation": 0,
+                "specularAntialias": true,
+                "occludeSpecular": 1,
+                "specularityFactorMap": null,
+                "specularityFactorMapChannel": "r",
+                "specularityFactorMapUv": 0,
+                "specularityFactorMapTiling": [
+                    1,
+                    1
+                ],
+                "specularityFactorMapOffset": [
+                    0,
+                    0
+                ],
+                "specularityFactorMapRotation": 0,
+                "enableGGXSpecular": false,
+                "anisotropyMap": null,
+                "anisotropyMapUv": 0,
+                "anisotropyMapTiling": [
+                    1,
+                    1
+                ],
+                "anisotropyMapOffset": [
+                    0,
+                    0
+                ],
+                "anisotropyMapRotation": 0,
+                "anisotropyIntensity": 0,
+                "anisotropyRotation": 0,
+                "metalnessMap": null,
+                "metalnessMapChannel": "r",
+                "metalnessMapUv": 0,
+                "metalnessMapTiling": [
+                    1,
+                    1
+                ],
+                "metalnessMapOffset": [
+                    0,
+                    0
+                ],
+                "metalnessMapRotation": 0,
+                "conserveEnergy": true,
+                "glossMap": null,
+                "glossMapChannel": "r",
+                "glossMapUv": 0,
+                "glossMapTiling": [
+                    1,
+                    1
+                ],
+                "glossMapOffset": [
+                    0,
+                    0
+                ],
+                "glossMapRotation": 0,
+                "clearCoatMap": null,
+                "clearCoatMapChannel": "r",
+                "clearCoatMapUv": 0,
+                "clearCoatMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatMapRotation": 0,
+                "clearCoatVertexColor": false,
+                "clearCoatVertexColorChannel": "r",
+                "clearCoatGlossMap": null,
+                "clearCoatGlossMapChannel": "r",
+                "clearCoatGlossMapUv": 0,
+                "clearCoatGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatGlossMapRotation": 0,
+                "clearCoatGlossVertexColor": false,
+                "clearCoatGlossVertexColorChannel": "r",
+                "clearCoatNormalMap": null,
+                "clearCoatNormalMapUv": 0,
+                "clearCoatNormalMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatNormalMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatNormalMapRotation": 0,
+                "sheenMap": null,
+                "sheenMapChannel": "rgb",
+                "sheenMapUv": 0,
+                "sheenMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenMapRotation": 0,
+                "sheenGlossMap": null,
+                "sheenGlossMapChannel": "r",
+                "sheenGlossMapUv": 0,
+                "sheenGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenGlossMapRotation": 0,
+                "emissiveMapChannel": "rgb",
+                "emissiveMapUv": 0,
+                "emissiveMapTiling": [
+                    1,
+                    1
+                ],
+                "emissiveMapOffset": [
+                    0,
+                    0
+                ],
+                "emissiveMapRotation": 0,
+                "normalMap": null,
+                "normalMapUv": 0,
+                "normalMapTiling": [
+                    1,
+                    1
+                ],
+                "normalMapOffset": [
+                    0,
+                    0
+                ],
+                "normalMapRotation": 0,
+                "refractionMap": null,
+                "refractionMapChannel": "r",
+                "refractionMapUv": 0,
+                "refractionMapTiling": [
+                    1,
+                    1
+                ],
+                "refractionMapOffset": [
+                    0,
+                    0
+                ],
+                "refractionMapRotation": 0,
+                "refractionVertexColor": false,
+                "refractionVertexColorChannel": "r",
+                "dispersion": 0,
+                "thicknessMap": null,
+                "thicknessMapChannel": "r",
+                "thicknessMapUv": 0,
+                "thicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "thicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "thicknessMapRotation": 0,
+                "thicknessVertexColor": false,
+                "thicknessVertexColorChannel": "r",
+                "iridescenceMap": null,
+                "iridescenceMapChannel": "r",
+                "iridescenceMapUv": 0,
+                "iridescenceMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceMapRotation": 0,
+                "iridescenceThicknessMap": null,
+                "iridescenceThicknessMapChannel": "r",
+                "iridescenceThicknessMapUv": 0,
+                "iridescenceThicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceThicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceThicknessMapRotation": 0,
+                "heightMap": null,
+                "heightMapChannel": "r",
+                "heightMapUv": 0,
+                "heightMapTiling": [
+                    1,
+                    1
+                ],
+                "heightMapOffset": [
+                    0,
+                    0
+                ],
+                "heightMapRotation": 0,
+                "heightMapFactor": 1,
+                "alphaToCoverage": false,
+                "alphaFade": 1,
+                "alphaDither": 1,
+                "opacityMapUv": 0,
+                "opacityMapTiling": [
+                    1,
+                    1
+                ],
+                "opacityMapOffset": [
+                    0,
+                    0
+                ],
+                "opacityMapRotation": 0,
+                "opacityFadesSpecular": true,
+                "opacityDither": "none",
+                "opacityShadowDither": "none",
+                "sphereMap": null,
+                "cubeMap": null,
+                "cubeMapProjection": 0,
+                "cubeMapProjectionBox": {
+                    "center": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "halfExtents": [
+                        0.5,
+                        0.5,
+                        0.5
+                    ]
+                },
+                "lightMap": null,
+                "lightMapChannel": "rgb",
+                "lightMapUv": 0,
+                "lightMapTiling": [
+                    1,
+                    1
+                ],
+                "lightMapOffset": [
+                    0,
+                    0
+                ],
+                "lightMapRotation": 0,
+                "depthTest": true,
+                "useFog": true,
+                "useSkybox": true,
+                "useTonemap": true,
+                "vertexColorGamma": false,
+                "anisotropy": 0,
+                "useGammaTonemap": true,
+                "shader": "blinn"
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948323"
+        },
+        "298948324": {
+            "name": "appartement.glb",
+            "type": "container",
+            "file": {
+                "hash": "07e823b8abc2dcb5d3d7d9369c68f360",
+                "size": 8003452,
+                "filename": "appartement.glb",
+                "url": "assets/appartement.glb/appartement.glb"
+            },
+            "data": {},
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948324"
+        },
+        "298948325": {
+            "name": "baked_Material_-2147480571_baseColor.jpeg",
+            "type": "texture",
+            "file": {
+                "filename": "baked_Material_-2147480571_baseColor.jpeg",
+                "hash": "e47b6dce300db7cc9df1d10d816809e3",
+                "size": 3201527,
+                "variants": {},
+                "url": "assets/appartement.glb/baked_Material_-2147480571_baseColor.jpeg"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": false,
+                "srgb": true,
+                "mipmaps": true
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948325"
+        },
+        "298948326": {
+            "name": "baked_Material_-2147483373_baseColor.jpeg",
+            "type": "texture",
+            "file": {
+                "filename": "baked_Material_-2147483373_baseColor.jpeg",
+                "hash": "7fb3c1eb537f7e0c5d156a1f121178f1",
+                "size": 1827124,
+                "variants": {},
+                "url": "assets/appartement.glb/baked_Material_-2147483373_baseColor.jpeg"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": false,
+                "srgb": true,
+                "mipmaps": true
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948326"
+        },
+        "298948327": {
+            "name": "baked_Material_-2147483373",
+            "type": "material",
+            "file": null,
+            "data": {
+                "blendType": 3,
+                "cull": 1,
+                "useLighting": false,
+                "twoSidedLighting": false,
+                "useMetalness": false,
+                "useMetalnessSpecularColor": false,
+                "depthWrite": true,
+                "glossInvert": false,
+                "clearCoatGlossInvert": false,
+                "sheenGlossInvert": false,
+                "useDynamicRefraction": false,
+                "useSheen": false,
+                "specularTint": false,
+                "useIridescence": false,
+                "diffuseVertexColor": false,
+                "diffuseVertexColorChannel": "rgb",
+                "emissiveVertexColor": true,
+                "emissiveVertexColorChannel": "rgb",
+                "specularVertexColor": false,
+                "specularVertexColorChannel": "rgb",
+                "metalness": 1,
+                "shininess": 0,
+                "opacity": 1,
+                "bumpMapFactor": 1,
+                "reflectivity": 1,
+                "alphaTest": 0,
+                "clearCoat": 0,
+                "clearCoatGloss": 1,
+                "clearCoatBumpiness": 1,
+                "specularityFactor": 1,
+                "refractionIndex": 0.666667,
+                "refraction": 0,
+                "sheenGloss": 0,
+                "thickness": 0,
+                "attenuationDistance": 0,
+                "emissiveIntensity": 1,
+                "iridescence": 0,
+                "iridescenceRefractionIndex": 0.666667,
+                "iridescenceThicknessMin": 0,
+                "iridescenceThicknessMax": 0,
+                "ambientTint": true,
+                "diffuseTint": true,
+                "emissiveTint": true,
+                "metalnessTint": true,
+                "sheenTint": true,
+                "sheenGlossTint": true,
+                "ambient": [
+                    1,
+                    1,
+                    1
+                ],
+                "diffuse": [
+                    0,
+                    0,
+                    0
+                ],
+                "emissive": [
+                    1,
+                    1,
+                    1
+                ],
+                "specular": [
+                    0,
+                    0,
+                    0
+                ],
+                "sheen": [
+                    1,
+                    1,
+                    1
+                ],
+                "attenuation": [
+                    1,
+                    1,
+                    1
+                ],
+                "emissiveMap": 298948326,
+                "opacityMap": 298948326,
+                "opacityMapChannel": "a",
+                "aoMap": null,
+                "aoMapChannel": "r",
+                "aoMapUv": 0,
+                "aoMapTiling": [
+                    1,
+                    1
+                ],
+                "aoMapOffset": [
+                    0,
+                    0
+                ],
+                "aoMapRotation": 0,
+                "aoIntensity": 1,
+                "diffuseMap": null,
+                "diffuseMapChannel": "rgb",
+                "diffuseMapUv": 0,
+                "diffuseMapTiling": [
+                    1,
+                    1
+                ],
+                "diffuseMapOffset": [
+                    0,
+                    0
+                ],
+                "diffuseMapRotation": 0,
+                "specularMap": null,
+                "specularMapChannel": "rgb",
+                "specularMapUv": 0,
+                "specularMapTiling": [
+                    1,
+                    1
+                ],
+                "specularMapOffset": [
+                    0,
+                    0
+                ],
+                "specularMapRotation": 0,
+                "specularAntialias": true,
+                "occludeSpecular": 1,
+                "specularityFactorMap": null,
+                "specularityFactorMapChannel": "r",
+                "specularityFactorMapUv": 0,
+                "specularityFactorMapTiling": [
+                    1,
+                    1
+                ],
+                "specularityFactorMapOffset": [
+                    0,
+                    0
+                ],
+                "specularityFactorMapRotation": 0,
+                "enableGGXSpecular": false,
+                "anisotropyMap": null,
+                "anisotropyMapUv": 0,
+                "anisotropyMapTiling": [
+                    1,
+                    1
+                ],
+                "anisotropyMapOffset": [
+                    0,
+                    0
+                ],
+                "anisotropyMapRotation": 0,
+                "anisotropyIntensity": 0,
+                "anisotropyRotation": 0,
+                "metalnessMap": null,
+                "metalnessMapChannel": "r",
+                "metalnessMapUv": 0,
+                "metalnessMapTiling": [
+                    1,
+                    1
+                ],
+                "metalnessMapOffset": [
+                    0,
+                    0
+                ],
+                "metalnessMapRotation": 0,
+                "conserveEnergy": true,
+                "glossMap": null,
+                "glossMapChannel": "r",
+                "glossMapUv": 0,
+                "glossMapTiling": [
+                    1,
+                    1
+                ],
+                "glossMapOffset": [
+                    0,
+                    0
+                ],
+                "glossMapRotation": 0,
+                "clearCoatMap": null,
+                "clearCoatMapChannel": "r",
+                "clearCoatMapUv": 0,
+                "clearCoatMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatMapRotation": 0,
+                "clearCoatVertexColor": false,
+                "clearCoatVertexColorChannel": "r",
+                "clearCoatGlossMap": null,
+                "clearCoatGlossMapChannel": "r",
+                "clearCoatGlossMapUv": 0,
+                "clearCoatGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatGlossMapRotation": 0,
+                "clearCoatGlossVertexColor": false,
+                "clearCoatGlossVertexColorChannel": "r",
+                "clearCoatNormalMap": null,
+                "clearCoatNormalMapUv": 0,
+                "clearCoatNormalMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatNormalMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatNormalMapRotation": 0,
+                "sheenMap": null,
+                "sheenMapChannel": "rgb",
+                "sheenMapUv": 0,
+                "sheenMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenMapRotation": 0,
+                "sheenGlossMap": null,
+                "sheenGlossMapChannel": "r",
+                "sheenGlossMapUv": 0,
+                "sheenGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenGlossMapRotation": 0,
+                "emissiveMapChannel": "rgb",
+                "emissiveMapUv": 0,
+                "emissiveMapTiling": [
+                    1,
+                    1
+                ],
+                "emissiveMapOffset": [
+                    0,
+                    0
+                ],
+                "emissiveMapRotation": 0,
+                "normalMap": null,
+                "normalMapUv": 0,
+                "normalMapTiling": [
+                    1,
+                    1
+                ],
+                "normalMapOffset": [
+                    0,
+                    0
+                ],
+                "normalMapRotation": 0,
+                "refractionMap": null,
+                "refractionMapChannel": "r",
+                "refractionMapUv": 0,
+                "refractionMapTiling": [
+                    1,
+                    1
+                ],
+                "refractionMapOffset": [
+                    0,
+                    0
+                ],
+                "refractionMapRotation": 0,
+                "refractionVertexColor": false,
+                "refractionVertexColorChannel": "r",
+                "dispersion": 0,
+                "thicknessMap": null,
+                "thicknessMapChannel": "r",
+                "thicknessMapUv": 0,
+                "thicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "thicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "thicknessMapRotation": 0,
+                "thicknessVertexColor": false,
+                "thicknessVertexColorChannel": "r",
+                "iridescenceMap": null,
+                "iridescenceMapChannel": "r",
+                "iridescenceMapUv": 0,
+                "iridescenceMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceMapRotation": 0,
+                "iridescenceThicknessMap": null,
+                "iridescenceThicknessMapChannel": "r",
+                "iridescenceThicknessMapUv": 0,
+                "iridescenceThicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceThicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceThicknessMapRotation": 0,
+                "heightMap": null,
+                "heightMapChannel": "r",
+                "heightMapUv": 0,
+                "heightMapTiling": [
+                    1,
+                    1
+                ],
+                "heightMapOffset": [
+                    0,
+                    0
+                ],
+                "heightMapRotation": 0,
+                "heightMapFactor": 1,
+                "alphaToCoverage": false,
+                "alphaFade": 1,
+                "alphaDither": 1,
+                "opacityMapUv": 0,
+                "opacityMapTiling": [
+                    1,
+                    1
+                ],
+                "opacityMapOffset": [
+                    0,
+                    0
+                ],
+                "opacityMapRotation": 0,
+                "opacityFadesSpecular": true,
+                "opacityDither": "none",
+                "opacityShadowDither": "none",
+                "sphereMap": null,
+                "cubeMap": null,
+                "cubeMapProjection": 0,
+                "cubeMapProjectionBox": {
+                    "center": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "halfExtents": [
+                        0.5,
+                        0.5,
+                        0.5
+                    ]
+                },
+                "lightMap": null,
+                "lightMapChannel": "rgb",
+                "lightMapUv": 0,
+                "lightMapTiling": [
+                    1,
+                    1
+                ],
+                "lightMapOffset": [
+                    0,
+                    0
+                ],
+                "lightMapRotation": 0,
+                "depthTest": true,
+                "useFog": true,
+                "useSkybox": true,
+                "useTonemap": true,
+                "vertexColorGamma": false,
+                "anisotropy": 0,
+                "useGammaTonemap": true,
+                "shader": "blinn"
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948327"
+        },
+        "298948328": {
+            "name": "baked_Material_-2147483312",
+            "type": "material",
+            "file": null,
+            "data": {
+                "blendType": 3,
+                "cull": 1,
+                "useLighting": false,
+                "twoSidedLighting": false,
+                "useMetalness": false,
+                "useMetalnessSpecularColor": false,
+                "depthWrite": true,
+                "glossInvert": false,
+                "clearCoatGlossInvert": false,
+                "sheenGlossInvert": false,
+                "useDynamicRefraction": false,
+                "useSheen": false,
+                "specularTint": false,
+                "useIridescence": false,
+                "diffuseVertexColor": false,
+                "diffuseVertexColorChannel": "rgb",
+                "emissiveVertexColor": true,
+                "emissiveVertexColorChannel": "rgb",
+                "specularVertexColor": false,
+                "specularVertexColorChannel": "rgb",
+                "metalness": 1,
+                "shininess": 0,
+                "opacity": 1,
+                "bumpMapFactor": 1,
+                "reflectivity": 1,
+                "alphaTest": 0,
+                "clearCoat": 0,
+                "clearCoatGloss": 1,
+                "clearCoatBumpiness": 1,
+                "specularityFactor": 1,
+                "refractionIndex": 0.666667,
+                "refraction": 0,
+                "sheenGloss": 0,
+                "thickness": 0,
+                "attenuationDistance": 0,
+                "emissiveIntensity": 1,
+                "iridescence": 0,
+                "iridescenceRefractionIndex": 0.666667,
+                "iridescenceThicknessMin": 0,
+                "iridescenceThicknessMax": 0,
+                "ambientTint": true,
+                "diffuseTint": true,
+                "emissiveTint": true,
+                "metalnessTint": true,
+                "sheenTint": true,
+                "sheenGlossTint": true,
+                "ambient": [
+                    1,
+                    1,
+                    1
+                ],
+                "diffuse": [
+                    0,
+                    0,
+                    0
+                ],
+                "emissive": [
+                    1,
+                    1,
+                    1
+                ],
+                "specular": [
+                    0,
+                    0,
+                    0
+                ],
+                "sheen": [
+                    1,
+                    1,
+                    1
+                ],
+                "attenuation": [
+                    1,
+                    1,
+                    1
+                ],
+                "emissiveMap": 298948329,
+                "opacityMap": 298948329,
+                "opacityMapChannel": "a",
+                "aoMap": null,
+                "aoMapChannel": "r",
+                "aoMapUv": 0,
+                "aoMapTiling": [
+                    1,
+                    1
+                ],
+                "aoMapOffset": [
+                    0,
+                    0
+                ],
+                "aoMapRotation": 0,
+                "aoIntensity": 1,
+                "diffuseMap": null,
+                "diffuseMapChannel": "rgb",
+                "diffuseMapUv": 0,
+                "diffuseMapTiling": [
+                    1,
+                    1
+                ],
+                "diffuseMapOffset": [
+                    0,
+                    0
+                ],
+                "diffuseMapRotation": 0,
+                "specularMap": null,
+                "specularMapChannel": "rgb",
+                "specularMapUv": 0,
+                "specularMapTiling": [
+                    1,
+                    1
+                ],
+                "specularMapOffset": [
+                    0,
+                    0
+                ],
+                "specularMapRotation": 0,
+                "specularAntialias": true,
+                "occludeSpecular": 1,
+                "specularityFactorMap": null,
+                "specularityFactorMapChannel": "r",
+                "specularityFactorMapUv": 0,
+                "specularityFactorMapTiling": [
+                    1,
+                    1
+                ],
+                "specularityFactorMapOffset": [
+                    0,
+                    0
+                ],
+                "specularityFactorMapRotation": 0,
+                "enableGGXSpecular": false,
+                "anisotropyMap": null,
+                "anisotropyMapUv": 0,
+                "anisotropyMapTiling": [
+                    1,
+                    1
+                ],
+                "anisotropyMapOffset": [
+                    0,
+                    0
+                ],
+                "anisotropyMapRotation": 0,
+                "anisotropyIntensity": 0,
+                "anisotropyRotation": 0,
+                "metalnessMap": null,
+                "metalnessMapChannel": "r",
+                "metalnessMapUv": 0,
+                "metalnessMapTiling": [
+                    1,
+                    1
+                ],
+                "metalnessMapOffset": [
+                    0,
+                    0
+                ],
+                "metalnessMapRotation": 0,
+                "conserveEnergy": true,
+                "glossMap": null,
+                "glossMapChannel": "r",
+                "glossMapUv": 0,
+                "glossMapTiling": [
+                    1,
+                    1
+                ],
+                "glossMapOffset": [
+                    0,
+                    0
+                ],
+                "glossMapRotation": 0,
+                "clearCoatMap": null,
+                "clearCoatMapChannel": "r",
+                "clearCoatMapUv": 0,
+                "clearCoatMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatMapRotation": 0,
+                "clearCoatVertexColor": false,
+                "clearCoatVertexColorChannel": "r",
+                "clearCoatGlossMap": null,
+                "clearCoatGlossMapChannel": "r",
+                "clearCoatGlossMapUv": 0,
+                "clearCoatGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatGlossMapRotation": 0,
+                "clearCoatGlossVertexColor": false,
+                "clearCoatGlossVertexColorChannel": "r",
+                "clearCoatNormalMap": null,
+                "clearCoatNormalMapUv": 0,
+                "clearCoatNormalMapTiling": [
+                    1,
+                    1
+                ],
+                "clearCoatNormalMapOffset": [
+                    0,
+                    0
+                ],
+                "clearCoatNormalMapRotation": 0,
+                "sheenMap": null,
+                "sheenMapChannel": "rgb",
+                "sheenMapUv": 0,
+                "sheenMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenMapRotation": 0,
+                "sheenGlossMap": null,
+                "sheenGlossMapChannel": "r",
+                "sheenGlossMapUv": 0,
+                "sheenGlossMapTiling": [
+                    1,
+                    1
+                ],
+                "sheenGlossMapOffset": [
+                    0,
+                    0
+                ],
+                "sheenGlossMapRotation": 0,
+                "emissiveMapChannel": "rgb",
+                "emissiveMapUv": 0,
+                "emissiveMapTiling": [
+                    1,
+                    1
+                ],
+                "emissiveMapOffset": [
+                    0,
+                    0
+                ],
+                "emissiveMapRotation": 0,
+                "normalMap": null,
+                "normalMapUv": 0,
+                "normalMapTiling": [
+                    1,
+                    1
+                ],
+                "normalMapOffset": [
+                    0,
+                    0
+                ],
+                "normalMapRotation": 0,
+                "refractionMap": null,
+                "refractionMapChannel": "r",
+                "refractionMapUv": 0,
+                "refractionMapTiling": [
+                    1,
+                    1
+                ],
+                "refractionMapOffset": [
+                    0,
+                    0
+                ],
+                "refractionMapRotation": 0,
+                "refractionVertexColor": false,
+                "refractionVertexColorChannel": "r",
+                "dispersion": 0,
+                "thicknessMap": null,
+                "thicknessMapChannel": "r",
+                "thicknessMapUv": 0,
+                "thicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "thicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "thicknessMapRotation": 0,
+                "thicknessVertexColor": false,
+                "thicknessVertexColorChannel": "r",
+                "iridescenceMap": null,
+                "iridescenceMapChannel": "r",
+                "iridescenceMapUv": 0,
+                "iridescenceMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceMapRotation": 0,
+                "iridescenceThicknessMap": null,
+                "iridescenceThicknessMapChannel": "r",
+                "iridescenceThicknessMapUv": 0,
+                "iridescenceThicknessMapTiling": [
+                    1,
+                    1
+                ],
+                "iridescenceThicknessMapOffset": [
+                    0,
+                    0
+                ],
+                "iridescenceThicknessMapRotation": 0,
+                "heightMap": null,
+                "heightMapChannel": "r",
+                "heightMapUv": 0,
+                "heightMapTiling": [
+                    1,
+                    1
+                ],
+                "heightMapOffset": [
+                    0,
+                    0
+                ],
+                "heightMapRotation": 0,
+                "heightMapFactor": 1,
+                "alphaToCoverage": false,
+                "alphaFade": 1,
+                "alphaDither": 1,
+                "opacityMapUv": 0,
+                "opacityMapTiling": [
+                    1,
+                    1
+                ],
+                "opacityMapOffset": [
+                    0,
+                    0
+                ],
+                "opacityMapRotation": 0,
+                "opacityFadesSpecular": true,
+                "opacityDither": "none",
+                "opacityShadowDither": "none",
+                "sphereMap": null,
+                "cubeMap": null,
+                "cubeMapProjection": 0,
+                "cubeMapProjectionBox": {
+                    "center": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "halfExtents": [
+                        0.5,
+                        0.5,
+                        0.5
+                    ]
+                },
+                "lightMap": null,
+                "lightMapChannel": "rgb",
+                "lightMapUv": 0,
+                "lightMapTiling": [
+                    1,
+                    1
+                ],
+                "lightMapOffset": [
+                    0,
+                    0
+                ],
+                "lightMapRotation": 0,
+                "depthTest": true,
+                "useFog": true,
+                "useSkybox": true,
+                "useTonemap": true,
+                "vertexColorGamma": false,
+                "anisotropy": 0,
+                "useGammaTonemap": true,
+                "shader": "blinn"
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948328"
+        },
+        "298948329": {
+            "name": "baked_Material_-2147483312_baseColor.jpeg",
+            "type": "texture",
+            "file": {
+                "filename": "baked_Material_-2147483312_baseColor.jpeg",
+                "hash": "4c2b2f7b889319e80d75f17b2f5ec0ec",
+                "size": 1700199,
+                "variants": {},
+                "url": "assets/appartement.glb/baked_Material_-2147483312_baseColor.jpeg"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": false,
+                "srgb": true,
+                "mipmaps": true
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948329"
+        },
+        "298948330": {
+            "name": "baked_Material_-2147483252_baseColor.jpeg",
+            "type": "texture",
+            "file": {
+                "filename": "baked_Material_-2147483252_baseColor.jpeg",
+                "hash": "fb52fa5d9f59345ea790614e9faa1ebd",
+                "size": 1241348,
+                "variants": {},
+                "url": "assets/appartement.glb/baked_Material_-2147483252_baseColor.jpeg"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": false,
+                "srgb": true,
+                "mipmaps": true
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948330"
+        },
+        "298948331": {
+            "name": "Material_-2147483616_baseColor.jpeg",
+            "type": "texture",
+            "file": {
+                "filename": "Material_-2147483616_baseColor.jpeg",
+                "hash": "57495d92feacd860f6ee2fd532f2ac94",
+                "size": 3088533,
+                "variants": {},
+                "url": "assets/appartement.glb/Material_-2147483616_baseColor.jpeg"
+            },
+            "data": {
+                "addressu": "repeat",
+                "addressv": "repeat",
+                "minfilter": "linear_mip_linear",
+                "magfilter": "linear",
+                "anisotropy": 1,
+                "rgbm": false,
+                "srgb": true,
+                "mipmaps": true
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948331"
+        },
+        "298948332": {
+            "name": "Object_1",
+            "type": "render",
+            "file": null,
+            "data": {
+                "containerAsset": 298948324,
+                "renderIndex": 1
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948332"
+        },
+        "298948333": {
+            "name": "Object_2",
+            "type": "render",
+            "file": null,
+            "data": {
+                "containerAsset": 298948324,
+                "renderIndex": 2
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948333"
+        },
+        "298948334": {
+            "name": "Object_0",
+            "type": "render",
+            "file": null,
+            "data": {
+                "containerAsset": 298948324,
+                "renderIndex": 0
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948334"
+        },
+        "298948335": {
+            "name": "Object_3",
+            "type": "render",
+            "file": null,
+            "data": {
+                "containerAsset": 298948324,
+                "renderIndex": 3
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948335"
+        },
+        "298948336": {
+            "name": "Object_4",
+            "type": "render",
+            "file": null,
+            "data": {
+                "containerAsset": 298948324,
+                "renderIndex": 4
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948336"
+        },
+        "298948337": {
+            "name": "Object_5",
+            "type": "render",
+            "file": null,
+            "data": {
+                "containerAsset": 298948324,
+                "renderIndex": 5
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948337"
+        },
+        "298948338": {
+            "name": "appartement",
+            "type": "template",
+            "file": null,
+            "data": {
+                "entities": {
+                    "c3d1d724-6537-40eb-9002-7afbc0b6c3e6": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [
+                            "49c3ba72-8cdc-4ba2-83da-1fa382b15045"
+                        ],
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            -90,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "c3d1d724-6537-40eb-9002-7afbc0b6c3e6",
+                        "name": "Sketchfab_model",
+                        "components": {},
+                        "parent": null
+                    },
+                    "49c3ba72-8cdc-4ba2-83da-1fa382b15045": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [
+                            "9ba42b57-52bc-4428-ba1f-4adcd71f0191"
+                        ],
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "49c3ba72-8cdc-4ba2-83da-1fa382b15045",
+                        "name": "root",
+                        "components": {},
+                        "parent": "c3d1d724-6537-40eb-9002-7afbc0b6c3e6"
+                    },
+                    "9ba42b57-52bc-4428-ba1f-4adcd71f0191": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [
+                            "33579e70-6d53-408f-b808-73bddfaade57",
+                            "2546da8e-f147-419d-a5a5-26a2ff350124",
+                            "3fa17667-5da6-4097-b4da-87c89da039f3",
+                            "78a58246-7c56-433c-be2b-fb68fee0fbe6",
+                            "aed8c706-3f78-4a81-afb8-f3748b31bc45"
+                        ],
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            90,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "9ba42b57-52bc-4428-ba1f-4adcd71f0191",
+                        "name": "GLTF_SceneRootNode",
+                        "components": {},
+                        "parent": "49c3ba72-8cdc-4ba2-83da-1fa382b15045"
+                    },
+                    "33579e70-6d53-408f-b808-73bddfaade57": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [
+                            "39b4dd2b-3f14-4f96-882a-9d7a4bf71d57"
+                        ],
+                        "position": [
+                            -3.28224,
+                            0,
+                            -1.28995
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "33579e70-6d53-408f-b808-73bddfaade57",
+                        "name": "Banheiros_Corredor_0",
+                        "components": {},
+                        "parent": "9ba42b57-52bc-4428-ba1f-4adcd71f0191"
+                    },
+                    "39b4dd2b-3f14-4f96-882a-9d7a4bf71d57": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [],
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "39b4dd2b-3f14-4f96-882a-9d7a4bf71d57",
+                        "name": "Object_4",
+                        "components": {
+                            "render": {
+                                "enabled": true,
+                                "type": "asset",
+                                "asset": 298948334,
+                                "materialAssets": [
+                                    298948328
+                                ],
+                                "layers": [
+                                    0
+                                ],
+                                "batchGroupId": null,
+                                "castShadows": true,
+                                "castShadowsLightmap": true,
+                                "receiveShadows": true,
+                                "lightmapped": false,
+                                "lightmapSizeMultiplier": 1,
+                                "castShadowsLightMap": true,
+                                "lightMapped": false,
+                                "lightMapSizeMultiplier": 1,
+                                "isStatic": false,
+                                "rootBone": null
+                            }
+                        },
+                        "parent": "33579e70-6d53-408f-b808-73bddfaade57"
+                    },
+                    "2546da8e-f147-419d-a5a5-26a2ff350124": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [
+                            "efb6f5de-f977-49c2-91d7-71a3ce0c0273"
+                        ],
+                        "position": [
+                            -3.28224,
+                            0,
+                            -1.28995
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "2546da8e-f147-419d-a5a5-26a2ff350124",
+                        "name": "Teto_1",
+                        "components": {},
+                        "parent": "9ba42b57-52bc-4428-ba1f-4adcd71f0191"
+                    },
+                    "efb6f5de-f977-49c2-91d7-71a3ce0c0273": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [],
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "efb6f5de-f977-49c2-91d7-71a3ce0c0273",
+                        "name": "Object_6",
+                        "components": {
+                            "render": {
+                                "enabled": true,
+                                "type": "asset",
+                                "asset": 298948332,
+                                "materialAssets": [
+                                    298948322
+                                ],
+                                "layers": [
+                                    0
+                                ],
+                                "batchGroupId": null,
+                                "castShadows": true,
+                                "castShadowsLightmap": true,
+                                "receiveShadows": true,
+                                "lightmapped": false,
+                                "lightmapSizeMultiplier": 1,
+                                "castShadowsLightMap": true,
+                                "lightMapped": false,
+                                "lightMapSizeMultiplier": 1,
+                                "isStatic": false,
+                                "rootBone": null
+                            }
+                        },
+                        "parent": "2546da8e-f147-419d-a5a5-26a2ff350124"
+                    },
+                    "3fa17667-5da6-4097-b4da-87c89da039f3": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [
+                            "a2d6b14f-e91c-4025-9a56-e5e632e05076"
+                        ],
+                        "position": [
+                            -2.08457,
+                            0.196113,
+                            -1.38791
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "3fa17667-5da6-4097-b4da-87c89da039f3",
+                        "name": "Chambre01_Meuble_Lit_2",
+                        "components": {},
+                        "parent": "9ba42b57-52bc-4428-ba1f-4adcd71f0191"
+                    },
+                    "a2d6b14f-e91c-4025-9a56-e5e632e05076": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [],
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "a2d6b14f-e91c-4025-9a56-e5e632e05076",
+                        "name": "Object_8",
+                        "components": {
+                            "render": {
+                                "enabled": true,
+                                "type": "asset",
+                                "asset": 298948333,
+                                "materialAssets": [
+                                    298948321
+                                ],
+                                "layers": [
+                                    0
+                                ],
+                                "batchGroupId": null,
+                                "castShadows": true,
+                                "castShadowsLightmap": true,
+                                "receiveShadows": true,
+                                "lightmapped": false,
+                                "lightmapSizeMultiplier": 1,
+                                "castShadowsLightMap": true,
+                                "lightMapped": false,
+                                "lightMapSizeMultiplier": 1,
+                                "isStatic": false,
+                                "rootBone": null
+                            }
+                        },
+                        "parent": "3fa17667-5da6-4097-b4da-87c89da039f3"
+                    },
+                    "78a58246-7c56-433c-be2b-fb68fee0fbe6": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [
+                            "2845985b-ec6f-4895-b30c-94dfd66e3d06"
+                        ],
+                        "position": [
+                            -3.28224,
+                            0,
+                            -1.28995
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "78a58246-7c56-433c-be2b-fb68fee0fbe6",
+                        "name": "Quartos_3",
+                        "components": {},
+                        "parent": "9ba42b57-52bc-4428-ba1f-4adcd71f0191"
+                    },
+                    "2845985b-ec6f-4895-b30c-94dfd66e3d06": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [],
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "2845985b-ec6f-4895-b30c-94dfd66e3d06",
+                        "name": "Object_10",
+                        "components": {
+                            "render": {
+                                "enabled": true,
+                                "type": "asset",
+                                "asset": 298948335,
+                                "materialAssets": [
+                                    298948327
+                                ],
+                                "layers": [
+                                    0
+                                ],
+                                "batchGroupId": null,
+                                "castShadows": true,
+                                "castShadowsLightmap": true,
+                                "receiveShadows": true,
+                                "lightmapped": false,
+                                "lightmapSizeMultiplier": 1,
+                                "castShadowsLightMap": true,
+                                "lightMapped": false,
+                                "lightMapSizeMultiplier": 1,
+                                "isStatic": false,
+                                "rootBone": null
+                            }
+                        },
+                        "parent": "78a58246-7c56-433c-be2b-fb68fee0fbe6"
+                    },
+                    "aed8c706-3f78-4a81-afb8-f3748b31bc45": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [
+                            "7e94cdd6-7733-4059-a30a-ce78e5670e6c",
+                            "b97797c2-0f0f-46d5-90fe-ca7e39f9bb3c"
+                        ],
+                        "position": [
+                            -3.28224,
+                            0,
+                            -1.28995
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "aed8c706-3f78-4a81-afb8-f3748b31bc45",
+                        "name": "Sala_Cozinha_4",
+                        "components": {},
+                        "parent": "9ba42b57-52bc-4428-ba1f-4adcd71f0191"
+                    },
+                    "7e94cdd6-7733-4059-a30a-ce78e5670e6c": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [],
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "7e94cdd6-7733-4059-a30a-ce78e5670e6c",
+                        "name": "Object_12",
+                        "components": {
+                            "render": {
+                                "enabled": true,
+                                "type": "asset",
+                                "asset": 298948336,
+                                "materialAssets": [
+                                    298948323
+                                ],
+                                "layers": [
+                                    0
+                                ],
+                                "batchGroupId": null,
+                                "castShadows": true,
+                                "castShadowsLightmap": true,
+                                "receiveShadows": true,
+                                "lightmapped": false,
+                                "lightmapSizeMultiplier": 1,
+                                "castShadowsLightMap": true,
+                                "lightMapped": false,
+                                "lightMapSizeMultiplier": 1,
+                                "isStatic": false,
+                                "rootBone": null
+                            }
+                        },
+                        "parent": "aed8c706-3f78-4a81-afb8-f3748b31bc45"
+                    },
+                    "b97797c2-0f0f-46d5-90fe-ca7e39f9bb3c": {
+                        "enabled": true,
+                        "tags": [],
+                        "children": [],
+                        "position": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "scale": [
+                            1,
+                            1,
+                            1
+                        ],
+                        "resource_id": "b97797c2-0f0f-46d5-90fe-ca7e39f9bb3c",
+                        "name": "Object_13",
+                        "components": {
+                            "render": {
+                                "enabled": true,
+                                "type": "asset",
+                                "asset": 298948337,
+                                "materialAssets": [
+                                    298948323
+                                ],
+                                "layers": [
+                                    0
+                                ],
+                                "batchGroupId": null,
+                                "castShadows": true,
+                                "castShadowsLightmap": true,
+                                "receiveShadows": true,
+                                "lightmapped": false,
+                                "lightmapSizeMultiplier": 1,
+                                "castShadowsLightMap": true,
+                                "lightMapped": false,
+                                "lightMapSizeMultiplier": 1,
+                                "isStatic": false,
+                                "rootBone": null
+                            }
+                        },
+                        "parent": "aed8c706-3f78-4a81-afb8-f3748b31bc45"
+                    }
+                }
+            },
+            "preload": true,
+            "tags": [],
+            "i18n": {},
+            "id": "298948338"
+        }
+    }
+}
