@@ -88,7 +88,7 @@ pc.script.createLoadingScreen((app) => {
 
         const instructions = document.createElement('div');
         instructions.id = 'instructions';
-        instructions.innerHTML = 'Press <b>W A S D</b> keys to walk &bull; Use your <b>Mouse</b> to look around (click on the screen before)';
+        instructions.innerHTML = '&bull; Press <b>W A S D</b> keys to walk <br> &bull; Use your <b>Mouse</b> to look around (click on the screen before)<br>&bull; Press <b>ESC</b> key to release the mouse pointer.<br> &bull; Press <b>F11</b> key to enter/exit full screen mode.';
         splash.appendChild(instructions);
     };
 
